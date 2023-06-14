@@ -1,6 +1,6 @@
 * Introduction
 * Installation
 * Functions:
-> queryfunction
-> setfunction
+1. queryfunction
+2. setfunction
  
